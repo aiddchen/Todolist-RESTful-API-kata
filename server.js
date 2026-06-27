@@ -99,4 +99,4 @@ const getReqListener = (req, res) => {
 
 // main -------------------------------------------------------------------------------
 const server = http.createServer(getReqListener);
-server.listen(8000);
+server.listen(process.env.PORT || 8000);
