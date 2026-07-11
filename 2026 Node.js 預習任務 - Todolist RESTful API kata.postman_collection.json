@@ -1,0 +1,151 @@
+{
+  "info": {
+    "_postman_id": "15ced225-446c-4228-9655-ac65790b1da7",
+    "name": "2026 Node.js 預習任務 - Todolist RESTful API kata",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "45763939",
+    "_collection_link": "https://go.postman.co/collection/45763939-15ced225-446c-4228-9655-ac65790b1da7?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "取得所有代辦",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "127.0.0.1:8000/todos",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "todos"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "新增單筆代辦",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"title\": \"潛水員戴夫\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "127.0.0.1:8000/todos",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "todos"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "清空所有代辦",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "DELETE",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": ""
+        },
+        "url": {
+          "raw": "127.0.0.1:8000/todos",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "todos"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "刪除單筆代辦",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "DELETE",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"title\": \"test\"\r\n}"
+        },
+        "url": {
+          "raw": "127.0.0.1:8000/todos/9f07574d-6386-49b3-b1d4-b8d02792b70f",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "todos",
+            "9f07574d-6386-49b3-b1d4-b8d02792b70f"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "修改單筆代辦",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"title\": \"Death Stranding\"\r\n}"
+        },
+        "url": {
+          "raw": "127.0.0.1:8000/todos/918da6fc-2439-49fd-b1e0-58b5aaeb42c7",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "todos",
+            "918da6fc-2439-49fd-b1e0-58b5aaeb42c7"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
